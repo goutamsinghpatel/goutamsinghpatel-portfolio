@@ -30,6 +30,7 @@ import bootstrap from './bootstrap.svg'
 import email from './email.svg'
 import camera from './camera.svg'
 import auth from'./auth.svg';
+import videocall from './videocall.svg'
 
 export {
     css,
@@ -64,5 +65,6 @@ export {
     bootstrap,
     camera,
     auth,
+    videocall
 
 }

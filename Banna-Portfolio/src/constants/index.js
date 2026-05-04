@@ -24,6 +24,7 @@ email,
     tailwindcss,
     bootstrap,
     threads,
+    videocall
 } from "../assets/icons";
 
 
@@ -136,6 +137,14 @@ export const socialLinks = [
 ];
 
 export const projects = [
+     {
+        iconUrl: videocall,
+        theme: 'btn-back-green',
+        name: 'video-config',
+        description: ' Developed a Zoom-like video calling platform using MERN stack, enabling real-time meetings, chat, and secure peer-to-peer connections. ',
+        link: 'https://v-call-1on7.onrender.com/',
+        github:"https://github.com/goutamsinghpatel/zoom-project",
+    },
      {
         iconUrl: camera,
         theme: 'btn-back-green',
